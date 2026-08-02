@@ -1,0 +1,149 @@
+@theme {
+
+  /* font family  */
+  --font-sans: "Inter", sans-serif;
+  --font-heading: "Inter", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  /* colors ---------------------------- */
+
+  /* Brand */
+
+  --color-primary: #4F46E5;
+  --color-primary-hover: #4338CA;
+  --color-primary-light: #818CF8;
+
+  --color-secondary: #F97316;
+  --color-secondary-hover: #EA580C;
+  --color-secondary-light: #FB923C;
+
+  /* Background */
+
+  --color-background: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-surface-hover: #F1F5F9;
+
+  /* Text */
+
+  --color-text-primary: #0F172A;
+  --color-text-secondary: #475569;
+  --color-text-muted: #94A3B8;
+  --color-text-white: #FFFFFF;
+
+  /* Border */
+
+  --color-border: #E2E8F0;
+  --color-divider: #CBD5E1;
+
+  /* Status */
+
+  --color-success: #22C55E;
+  --color-warning: #FACC15;
+  --color-error: #EF4444;
+  --color-info: #3B82F6;
+
+  /* ------------------------------------ */
+
+  /* font size */
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --text-6xl: 3.75rem;
+
+  /* font weight */
+
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  /* line height */
+
+  --leading-tight: 1.2;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.75;
+
+ /* spacing */
+
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  --spacing-3xl: 4rem;
+  --spacing-4xl: 5rem;
+  --spacing-5xl: 6rem;
+
+  /* border radius */
+
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+  --radius-full: 9999px;
+
+  
+  /* shadows */
+  --shadow-sm: 0 1px 2px rgba(15,23,42,.05);
+
+  --shadow-md:
+    0 4px 8px rgba(15,23,42,.08);
+
+  --shadow-lg:
+    0 10px 20px rgba(15,23,42,.10);
+
+  --shadow-xl:
+    0 20px 40px rgba(15,23,42,.12);
+
+  /* transitions */
+
+  --default-transition-duration: 250ms;
+
+  --ease-default: cubic-bezier(.4,0,.2,1);
+
+ /* break points */
+
+  --breakpoint-sm: 640px;
+
+  --breakpoint-md: 768px;
+
+  --breakpoint-lg: 1024px;
+
+  --breakpoint-xl: 1280px;
+
+  --breakpoint-2xl: 1536px;
+
+ /* max width */
+  --container-sm: 640px;
+
+  --container-md: 768px;
+
+  --container-lg: 1024px;
+
+  --container-xl: 1280px;
+
+  --container-2xl: 1536px;
+
+  /* z index */
+
+  --z-base: 1;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-navbar: 300;
+  --z-overlay: 400;
+  --z-modal: 500;
+  --z-toast: 600;
+
+}
